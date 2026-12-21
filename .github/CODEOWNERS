@@ -51,6 +51,7 @@
 /resources/ @The-Vulcan-Framework/design-team
 
 # Release management
+/.github/SUPPORTED_VERSIONS.md @The-Vulcan-Framework/release-managers
 /CHANGELOG.md @The-Vulcan-Framework/release-managers
 
 # Security
@@ -58,10 +59,18 @@
 
 # Community and contribution
 /.github/CONTRIBUTING.md @The-Vulcan-Framework/community-support-team
+/.github/CONTRIBUTORS.md @The-Vulcan-Framework/community-support-team
 /.github/CODE_OF_CONDUCT.md @The-Vulcan-Framework/community-support-team
 
 # Governance
 /.github/AUTHORS.md @The-Vulcan-Framework/admin-team
+
+# Funding and sponsorship
+/.github/FUNDING.yml @The-Vulcan-Framework/admin-team
+
+# Community and contribution
+/.github/SUPPORT.md @The-Vulcan-Framework/community-support-team
+/.github/CONTRIBUTORS.md @The-Vulcan-Framework/community-support-team
 
 # Licensing and legal compliance
 /LICENSE @The-Vulcan-Framework/legal-team
