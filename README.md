@@ -3,14 +3,11 @@
     width="25"
     alt=""
   />
-  Vulcan Template
-</h1>
-
-<p align="center">
+  Vulcan Template<br>
   <a href="./LICENSE">
     <img src="https://img.shields.io/badge/License-Vulcan%201.0-FF5722?style=flat&amp;labelColor=30363d" alt="Vulcan Framework License 1.0"
     /></a>
-</p>
+</h1>
 
 **Vulcan Template** is the starting point for new repositories in
 [The Vulcan Framework](https://github.com/The-Vulcan-Framework).
