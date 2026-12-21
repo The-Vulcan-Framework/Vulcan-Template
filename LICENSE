@@ -64,20 +64,41 @@ These restrictions do not limit independently written code that uses
 Vulcan through its public interfaces. A separate written authorization
 from the relevant rights holders is required for additional permissions.
 
-5. Limited permission for templates
+5. Limited permission for template configuration files
 
-Only files expressly listed as adaptable in a TEMPLATE-SCOPE.md file
-issued by Licensor qualify. You may copy, modify and distribute those
-files, in source or compiled form, as part of your own projects, including
-commercial projects. Keep this License and applicable notices with those
-files, mark changed files or list the changes in an accompanying notice,
-and identify which files this License covers. You may place the notice
-and License in a licenses directory. Your own original work remains yours.
+As an exception to section 4, you may copy, modify and distribute
+the following configuration files as part of your own projects,
+including commercial projects.
 
-This permission does not allow distribution of a standalone template
-or template product. It never covers Vulcan framework implementation
-code, branding, this License or the scope declaration itself. Adding a
-scope declaration to a copy does not grant new rights.
+This permission applies exclusively to files supplied under this
+License in the official Vulcan Template repository:
+
+https://github.com/The-Vulcan-Framework/Vulcan-Template
+
+The following files are covered by this permission, where present
+at the root of the original template repository:
+
+- .editorconfig
+- .gitattributes
+- .gitignore
+- .rustfmt.toml
+- rustfmt.toml
+- clippy.toml
+- rust-toolchain.toml
+
+Keep a copy of this License and applicable notices with those files.
+Identify the files covered by this License and mark changed files
+or list the changes in an accompanying notice.
+
+You may place the notice and License in a licenses directory.
+You retain all rights to your own original work.
+
+This permission does not allow distribution of a standalone
+template or template product.
+
+It does not extend to Vulcan framework implementation code,
+branding, trademarks, this License or unrelated files sharing
+the same names.
 
 6. Platforms, rights and contributions
 
