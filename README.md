@@ -46,7 +46,7 @@ cargo test
 cargo doc --no-deps
 ```
 
-## <img src="https://the-vulcan-framework.github.io/resources/graphics/icons/vulcan.svg" width="15" alt="" />Repository Structure
+## <img src="https://the-vulcan-framework.github.io/resources/graphics/icons/vulcan.svg" width="15" alt="" /> Repository Structure
 
 This repository provides a standardized foundation for projects
 within The Vulcan Framework ecosystem.
